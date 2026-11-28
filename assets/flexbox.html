@@ -70,9 +70,37 @@
             /* border: 1px solid black; */
             background-color: rgb(85, 163, 173);
         }
+        .back{
+            height: 40px;
+            width: 90px;
+            position: absolute;
+            top: 2.5%;
+            left: 2%;
+            text-decoration: none;
+            color: inherit;
+            /* background: navy; */
+            border: 1px solid navy;
+            border-radius: 99px;
+            display: flex;align-items: center;justify-content: center;
+            font-weight: 600;
+            font-style: italic;
+        }
+        .back:hover{
+            background: rgba(0, 0, 255, 0.279);
+            border: none;
+            color: white;
+        }
+        @media (max-width:560px) {
+            .back{
+                top: 92%;
+                border: 1px solid white;
+                color: rgb(186, 186, 186);
+            }
+        }
     </style>
 </head>
 <body>
+    <a href="" class="back">&larr; Back</a>
     <h1 align="center">Flex Box</h1>
     <div class="con">
         <div class="header"></div>

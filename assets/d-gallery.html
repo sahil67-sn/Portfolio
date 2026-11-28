@@ -37,6 +37,26 @@
             transform: scale(1.09999);
             border-radius: 20px;
         }
+        .back{
+            height: 40px;
+            width: 90px;
+            position: absolute;
+            top: 2%;
+            left: 2%;
+            text-decoration: none;
+            color: inherit;
+            /* background: navy; */
+            border: 1px solid navy;
+            border-radius: 99px;
+            display: flex;align-items: center;justify-content: center;
+            font-weight: 600;
+            font-style: italic;
+        }
+        .back:hover{
+            background: rgba(0, 0, 255, 0.279);
+            border: none;
+            color: white;
+        }
         @media (max-width:960px) {
             .con{
                 flex-wrap: wrap;
@@ -44,11 +64,19 @@
             .box{
                 width: 50%;
             }
-            
+        }
+        @media (max-width:560px) {
+            .back{
+                position: fixed;
+                top: 92%;
+                border: none;
+                background: rgba(255, 255, 255, 0.858);
+            }
         }
     </style>
 </head>
 <body>
+    <a href="" class="back">&larr; Back</a>
     <h1>Dynamic Gallery</h1>
     <div class="con">
         <div class="box">

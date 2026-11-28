@@ -16,7 +16,7 @@ body{
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(135deg, #667eea, #764ba2);
+    /* background: linear-gradient(135deg, #667eea, #764ba2); */
 }
 .tray{
     height: 15%;
@@ -41,7 +41,31 @@ body{
 .tray a.active{
     border-bottom: 3px solid #fff;
 }
+.back{
+    height: 40px;
+    width: 90px;
+    position: absolute;
+    top: 1.5%;
+    left: 2%;
+    text-decoration: none;
+    color: inherit;
+    /* background: navy; */
+    border: 1px solid navy;
+    border-radius: 99px;
+    display: flex;align-items: center;justify-content: center;
+    font-weight: 600;
+    font-style: italic;
+}
+.back:hover{
+    background: rgba(0, 0, 255, 0.279);
+    border: none;
+    color: white;
+}
+
 @media (max-width: 600px) {
+    .title{
+        line-height: 1.5;
+    }
     .tray{
         flex-direction: column;
         height: 60%;
@@ -49,5 +73,10 @@ body{
     }
     .tray a{
         padding: 10px 20px;
+    }
+    .back{
+        top: 92%;
+        color: white;
+        border: 1px solid white;
     }
 }

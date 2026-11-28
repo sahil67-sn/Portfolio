@@ -47,6 +47,26 @@
         tr:hover{
             background-color: rgb(199, 240, 255,.3);
         }
+        .back{
+            height: 40px;
+            width: 90px;
+            position: absolute;
+            top: 2%;
+            left: 2%;
+            text-decoration: none;
+            color: inherit;
+            /* background: navy; */
+            border: 1px solid navy;
+            border-radius: 99px;
+            display: flex;align-items: center;justify-content: center;
+            font-weight: 600;
+            font-style: italic;
+        }
+        .back:hover{
+            background: rgba(0, 0, 255, 0.279);
+            border: none;
+            color: white;
+        }
         @media (max-width:600px) {
             body{
                 padding: 15px;
@@ -54,10 +74,14 @@
             th,td{
                 padding: 10px;
             }
+            .back{
+                top: 90%;
+            }
         }
     </style>
 </head>
 <body>
+    <a href="" class="back">&larr; Back</a>
     <h1>Electronics Items</h1>
     <div class="con">
         <table>
