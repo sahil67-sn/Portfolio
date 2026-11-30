@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Profile Card UI/UX Design</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="back.css">
     <style>
         *{
             margin: 0;
@@ -185,7 +186,7 @@
             align-items: center;
             gap: 0.35rem;
         }
-        .back{
+        /* .back{
             height: 40px;
             width: 90px;
             position: absolute;
@@ -193,7 +194,6 @@
             left: 2%;
             text-decoration: none;
             color: inherit;
-            /* background: navy; */
             border: 1px solid navy;
             border-radius: 99px;
             display: flex;align-items: center;justify-content: center;
@@ -204,7 +204,7 @@
             background: rgba(0, 0, 255, 0.279);
             border: none;
             color: white;
-        }
+        } */
         /* @media (max-width:1080px) {
             .bottom h2{
             font-size: 1.5rem;
@@ -267,6 +267,9 @@
                 gap: 0.2rem;
                 line-height: 1;
             }
+            .back{
+                top: 92%;
+            }
         }
         /* @media (max-width:1020px) {
             .box{
@@ -321,7 +324,7 @@
     </style>
 </head>
 <body>
-    <a href="" class="back">&larr; Back</a>
+    <a href="javascript:history.back()" class="back">&larr; Back</a>
     <h1 class="title">UI/UX</h1>
     <div class="con">
         <div class="box">

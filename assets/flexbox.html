@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Flex Box</title>
+    <link rel="stylesheet" href="back.css">
     <style>
         *{
             text-transform: capitalize;
@@ -70,7 +71,7 @@
             /* border: 1px solid black; */
             background-color: rgb(85, 163, 173);
         }
-        .back{
+        /* .back{
             height: 40px;
             width: 90px;
             position: absolute;
@@ -78,7 +79,6 @@
             left: 2%;
             text-decoration: none;
             color: inherit;
-            /* background: navy; */
             border: 1px solid navy;
             border-radius: 99px;
             display: flex;align-items: center;justify-content: center;
@@ -89,18 +89,18 @@
             background: rgba(0, 0, 255, 0.279);
             border: none;
             color: white;
-        }
-        @media (max-width:560px) {
+        } */
+        /* @media (max-width:560px) {
             .back{
                 top: 92%;
                 border: 1px solid white;
                 color: rgb(186, 186, 186);
             }
-        }
+        } */
     </style>
 </head>
 <body>
-    <a href="" class="back">&larr; Back</a>
+    <a href="javascript:history.back()" class="back">&larr; Back</a>
     <h1 align="center">Flex Box</h1>
     <div class="con">
         <div class="header"></div>

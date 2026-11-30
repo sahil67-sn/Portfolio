@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>News Page</title>
+    <link rel="stylesheet" href="back.css">
     <style>
         *{
             padding: 0;
@@ -44,7 +45,7 @@
             margin: 1% 0 1% 0;
             padding: 15px;
         }
-        .back{
+        /* .back{
             height: 40px;
             width: 90px;
             position: absolute;
@@ -52,7 +53,6 @@
             left: 1%;
             text-decoration: none;
             color: inherit;
-            /* background: navy; */
             border: 1px solid navy;
             border-radius: 99px;
             display: flex;align-items: center;justify-content: center;
@@ -63,25 +63,25 @@
             background: rgba(0, 0, 255, 0.279);
             border: none;
             color: white;
-        }
+        } */
         @media (max-width:860px) {
             .clm{
                 column-count: 2;
                 column-gap: 20px;
             }
         }
-        @media (max-width:560px) {
+        /* @media (max-width:560px) {
             .back{
                 position: fixed;
                 top: 92%;
                 border: none;
                 background: rgba(255, 255, 255, 0.881);
             }
-        }
+        } */
     </style>
 </head>
 <body>
-    <a href="" class="back">&larr; Back</a>
+    <a href="javascript:history.back()" class="back">&larr; Back</a>
     <h1>Times of India</h1>
     <marquee behavior="" direction="">
         <h2>!!Breaking News!! Cold wave sets in across North India <> Metro services extended on new corridor <> Students gear up for board exams <> Air quality improves after light showers !!</h2>

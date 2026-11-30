@@ -41,7 +41,7 @@ body{
 .tray a.active{
     border-bottom: 3px solid #fff;
 }
-.back{
+/* .back{
     height: 40px;
     width: 90px;
     position: absolute;
@@ -49,7 +49,6 @@ body{
     left: 2%;
     text-decoration: none;
     color: inherit;
-    /* background: navy; */
     border: 1px solid navy;
     border-radius: 99px;
     display: flex;align-items: center;justify-content: center;
@@ -60,7 +59,7 @@ body{
     background: rgba(0, 0, 255, 0.279);
     border: none;
     color: white;
-}
+} */
 
 @media (max-width: 600px) {
     .title{
@@ -74,9 +73,9 @@ body{
     .tray a{
         padding: 10px 20px;
     }
-    .back{
+    /* .back{
         top: 92%;
         color: white;
         border: 1px solid white;
-    }
+    } */
 }

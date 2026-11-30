@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temples</title>
+    <style>
+        *{
+            margin: 0;padding: 0;box-sizing: border-box;
+        }
+        html,body{
+            background: transparent;
+        }
+        body{
+            min-height: 100vh;
+            padding: 20px;
+            color: white;
+            line-height: 1.8;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+        h1{
+            font-size: clamp(25px,4vw,48px);
+            color: #ffd166;
+            text-align: center;
+        }
+        .line{
+            width: 80px;height: 4px;
+            border-radius: 99px;
+            background: linear-gradient(90deg,#ffd166,#ff9f68);
+            margin: 5px auto 20px;
+        }
+        .grid{
+            display: flex;flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        .card{
+            flex: 1;
+            min-width: 220px;
+            padding: 15px;
+            border-radius: 24px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+            transition: .3s;
+        }
+        .card:hover{
+            transform: translateY(-6px);
+            border-color: #ffd166;
+            background: rgba(255, 255, 255, 0.16);
+        }
+        .pic{
+            overflow: hidden;
+            border-radius: 16px;
+            margin-bottom: 12px;
+        }
+        .pic img{
+            width: 100%;
+            height: clamp(120px,14vw,170px);
+            object-fit: cover;
+            display: block;
+            transition: .5s;
+        }
+        .card:hover .pic img{
+            transform: scale(1.12);
+        }
+        .tag{
+            display: inline-block;
+            margin-top: 10px;
+            padding: 3px 18px;
+            border-radius: 99px;
+            background: linear-gradient(90deg,#ffd166,#ff9f68);
+            color: #4a1228;
+            font-size: 13px;
+            font-weight: 700;
+        }
+        .card h2{
+            font-size: clamp(18px,2vw,26px);
+            color: #ffd166;
+            margin-bottom: 4px;
+        }
+        .card p{
+            font-size: clamp(13px,1.3vw,18px);
+        }
+        ::-webkit-scrollbar{width: 8px;}
+        ::-webkit-scrollbar-thumb{background: #ff9f68;border-radius: 99px;}
+    </style>
+</head>
+<body>
+    <h1>Temples</h1>
+    <div class="line"></div>
+    <div class="grid">
+        <div class="card">
+            <div class="pic"><img src="images/brahma.svg" alt="Brahma Temple"></div>
+            <h2>Brahma Temple</h2>
+            <p>One of the very few temples of Lord Brahma in the world and the most important place to visit in Pushkar.</p>
+            <span class="tag">Must Visit</span>
+        </div>
+        <div class="card">
+            <div class="pic"><img src="images/savitri.svg" alt="Savitri Mata Temple"></div>
+            <h2>Savitri Mata Temple</h2>
+            <p>Built on top of a hill. Climb or take the ropeway to see the whole town and lake from above.</p>
+            <span class="tag">Sunset View</span>
+        </div>
+        <div class="card">
+            <div class="pic"><img src="images/varaha.svg" alt="Varaha Temple"></div>
+            <h2>Varaha Temple</h2>
+            <p>Dedicated to Lord Vishnu in his Varaha avatar, famous for its old carvings and big hall.</p>
+            <span class="tag">Old Carvings</span>
+        </div>
+        <div class="card">
+            <div class="pic"><img src="images/rangji.svg" alt="Rangji Temple"></div>
+            <h2>Rangji Temple</h2>
+            <p>A beautiful temple in South Indian, Rajput and Mughal style, dedicated to Lord Vishnu.</p>
+            <span class="tag">Architecture</span>
+        </div>
+    </div>
+</body>
+</html>
