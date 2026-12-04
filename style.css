@@ -586,115 +586,115 @@ header{
     color: var(--muted);
 }
 .as-cards{
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 40px;
-            padding: 20px 0 30px 0;
-            position: relative;
-            overflow: hidden;
-            /* background-image: 
-            radial-gradient(circle at 1px 1px ,rgba(30, 64, 216, 0.438) 1.5px,transparent 0);
-            background-size: 28px 28px; */
-        }
-        .as-card{
-            display: flex;
-            flex-direction: column;
-            width: 340px;
-            max-width: 100%;
-            border: 1px solid rgba(173, 216, 230, 0.278);
-            border-radius: 30px;
-            overflow: hidden;
-            background: white;
-            box-shadow: 0 10px 30px -10px rgba(14, 27, 77, .4);
-            transition: .4s var(--ease);
-        }
-        .as-card:hover{
-            transform: translateY(-8px);
-            /* box-shadow: 0 30px 50px -28px rgba(14, 27, 77, .5); */
-        }
-        .as-top{
-            position: relative;
-            flex: none;
-            height: 110px;
-            background-color: var(--cobalt);
-            background-image:
-                radial-gradient(circle, rgba(255, 255, 255, .3) 0 5px, transparent 6px),
-                radial-gradient(circle, rgba(255, 255, 255, .15) 0 9px, transparent 10px);
-            background-size: 30px 30px;
-            background-position: 0 0, 15px 15px;
-            transition: background-position 1s cubic-bezier(.2, .8, .2, 1);
-        }
-        .as-card:hover .as-top{
-            background-position: 30px 30px, 45px 45px;
-        }
-        .as-mirrr{
-            height: 65px;
-            width: 60px;
-            background: white;
-            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.626);
-            position: absolute;
-            left: 10%;
-            bottom: -18%;
-            border-radius: 50% 50% 5px 5px;
-            display: flex;align-items: center;justify-content: center;
-        }
-        .as-bottom{
-            flex: 1;
-            display: flex;
-            flex-direction: column;
-            padding: 34px 28px 28px;
-            line-height: 1.9;
-            color: var(--muted);
-        }
-        .as-bottom>h2, b{
-            color: var(--ink);
-        }
-        .as-num{
-            font-size: .8rem;
-            font-weight: 700;
-            color: var(--accent);
-            line-height: 1.2;
-        }
-        .as-subject{
-            font-size: .9rem;
-            color: var(--muted);
-        }
-        .as-bottom p{
-            font-size: .92rem;
-            color: #374151;
-            line-height: 1.6;
-            margin-top: 6px;
-        }
-        .as-tags{
-            margin: 18px 0;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 15px;
-        }
-        .as-tags span{
-            font-size: .72rem;
-            padding: 3px 10px;
-            border-radius: 99px;
-            background: #eef0ff;;
-            color: var(--cobalt);
-         }
-        .as-btn{
-            padding: 10px 50px;
-            border-radius: 10px;
-            text-decoration: none;
-            background: var(--ink);
-            color: #fff;
-            font-weight: 700;
-            font-size: 1.2rem;
-            line-height: 1.5;
-            transition: background .2s;
-            text-align: center;
-            margin-top: auto;
-        }
-        .as-btn:hover{
-            background: #3730a3;
-        }
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px 0 30px 0;
+    position: relative;
+    overflow: hidden;
+    /* background-image: 
+    radial-gradient(circle at 1px 1px ,rgba(30, 64, 216, 0.438) 1.5px,transparent 0);
+    background-size: 28px 28px; */
+}
+.as-card{
+    display: flex;
+    flex-direction: column;
+    width: 340px;
+    max-width: 100%;
+    border: 1px solid rgba(173, 216, 230, 0.278);
+    border-radius: 30px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 10px 30px -10px rgba(14, 27, 77, .4);
+    transition: .4s var(--ease);
+}
+.as-card:hover{
+    transform: translateY(-8px);
+    /* box-shadow: 0 30px 50px -28px rgba(14, 27, 77, .5); */
+}
+.as-top{
+    position: relative;
+    flex: none;
+    height: 110px;
+    background-color: var(--cobalt);
+    background-image:
+        radial-gradient(circle, rgba(255, 255, 255, .3) 0 5px, transparent 6px),
+        radial-gradient(circle, rgba(255, 255, 255, .15) 0 9px, transparent 10px);
+    background-size: 30px 30px;
+    background-position: 0 0, 15px 15px;
+    transition: background-position 1s cubic-bezier(.2, .8, .2, 1);
+}
+.as-card:hover .as-top{
+    background-position: 30px 30px, 45px 45px;
+}
+.as-mirrr{
+    height: 65px;
+    width: 60px;
+    background: white;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.626);
+    position: absolute;
+    left: 10%;
+    bottom: -18%;
+    border-radius: 50% 50% 5px 5px;
+    display: flex;align-items: center;justify-content: center;
+}
+.as-bottom{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 34px 28px 28px;
+    line-height: 1.9;
+    color: var(--muted);
+}
+.as-bottom>h2, b{
+    color: var(--ink);
+}
+.as-num{
+    font-size: .8rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.2;
+}
+.as-subject{
+    font-size: .9rem;
+    color: var(--muted);
+}
+.as-bottom p{
+    font-size: .92rem;
+    color: #374151;
+    line-height: 1.6;
+    margin-top: 6px;
+}
+.as-tags{
+    margin: 18px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.as-tags span{
+    font-size: .72rem;
+    padding: 3px 10px;
+    border-radius: 99px;
+    background: #eef0ff;;
+    color: var(--cobalt);
+}
+.as-btn{
+    padding: 10px 50px;
+    border-radius: 10px;
+    text-decoration: none;
+    background: var(--ink);
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.2rem;
+    line-height: 1.5;
+    transition: background .2s;
+    text-align: center;
+    margin-top: auto;
+}
+.as-btn:hover{
+    background: #3730a3;
+}
 /* .assignment-card{
     width: 340px;
     max-width: 100%;
