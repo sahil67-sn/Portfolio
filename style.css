@@ -740,31 +740,11 @@ header{
     line-height: 1.9;
     color: var(--muted);
 }
-.bottom>h2, b{
-    color: var(--ink);
-}
-.bottom ul{
-    margin: 8px 0 0 18px;
-} */
-.assignment-all{
-    height: 60px;
-    width: 300px;
-    /* padding: 30px; */
-    /* background: green; */
-    /* background: black; */
-    display: flex;align-items: center;justify-content: center;
-    overflow: hidden;
-    /* border-radius: 50px; */
-    margin: 30px 0 0 0;
-    /* border-color: 30px; */
-    /* border: 1px solid var(--ink); */
-
-}
 .assignment-all a{
     height: 50px;
     width: 150px;
     display: flex;align-items: center;justify-content: center;
-    /* padding: 20px; */
+    /* padding: 20px;
     border: 1px solid var(--ink);
     border-radius: 99px;
     font-weight: 700;
