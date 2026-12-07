@@ -760,22 +760,6 @@ header{
     font-weight: 700;
     transition: .5s;
 }
-/* .assignment-al {
-    height: 50px;
-    width: 60%;
-    background: var(--ink);
-    border: 1px solid var(--ink);
-    padding: 20px;
-    font-size: clamp(20px ,3vw,20px);
-    text-decoration: none;
-    color: var(--white);
-    font-weight: 800;
-    padding: 30px;
-    border: 1px solid rgba(173, 216, 230, 0.278);
-    display: flex;align-items: center;justify-content: center;
-    border-radius: 99px;
-    box-shadow: 0 10px 30px -18px rgba(14, 27, 77, .4);
-} */
 .view:hover{
     border: none;
     background: var(--cobalt);
@@ -799,12 +783,6 @@ header{
     display: flex;
     /* align-items: end; */
     /* padding: clamp(20px, 3vw, 36px); */
-    color: white;
-    margin-bottom: 48px;
-    overflow: hidden;
-    animation: zoom 100s infinite linear;
-    position: relative;
-}
 @keyframes zoom{
     0%,100%{
         background-position: 50% 50%;
