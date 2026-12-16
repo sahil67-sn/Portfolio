@@ -243,12 +243,9 @@ header{
     border-radius: 50%;
     border: 2px dashed gray;
     position: absolute;
-    animation: oval 20s infinite linear;
+    animation: ovl 20s infinite linear;
 }
-@keyframes oval{
-    0%{
-        transform: rotate(0deg);
-    }
+@keyframes ova{
     100%{
         transform: rotate(360deg);
     }
