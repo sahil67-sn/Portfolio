@@ -243,12 +243,11 @@ header{
     border-radius: 50%;
     border: 2px dashed gray;
     position: absolute;
-    animation: ovl 20s infinite linear;
+    animation: oval 20s infinite linear;
 }
-@keyframes ova{
-    100%{
-        transform: rotate(360deg);
-    }
+
+@keyframes oval{
+    to{ transform: rotate(360deg); }
 }
 .circle{
     height: 30%;
